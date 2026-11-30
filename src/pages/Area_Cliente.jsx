@@ -14,7 +14,7 @@ const Area_Cliente = () => {
                 <div className="logo-area_cliente">
                     <Link to="/produtos">
                         <img src={logo} alt="" />
-                        <p>SHARK3D</p>
+                            <p>AUTOCENTER PRIME</p>
                     </Link>
                 </div>
 
