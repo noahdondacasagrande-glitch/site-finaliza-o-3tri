@@ -7,7 +7,7 @@ const Header = () => {
         <header className="header">
             <Link to="/produtos" className="logo">
                 <img src={logo} alt="Logo SHARK3D" />
-                <p>SHARK3D</p>
+                <p>AUTOCENTER PRIME</p>
             </Link>
         </header>
     );
