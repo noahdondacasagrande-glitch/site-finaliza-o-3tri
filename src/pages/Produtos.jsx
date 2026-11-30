@@ -1,4 +1,3 @@
-import logo from "../assets/images/logo.png";
 import imagemP1 from "../assets/images/imagemP1.jpg";
 import imagemP2 from "../assets/images/imagemP2.jpg";
 import imagemP3 from "../assets/images/imagemP3.jpg";
@@ -43,8 +42,8 @@ function Produtos() {
             <div className="header-produtos">
                 <div className="header">
                     <a href="/" className="logo">
-                        <img src={logo} alt="" />
-                        <p>SHARK3D</p>
+                       
+                        <p>AUTOCENTER PRIME</p>
                     </a>
                     <div className="separador-header-direita">
                         <div className="pesquisa">

@@ -1,4 +1,3 @@
-import logo from "../assets/images/logo.png";
 import google_logo from "../assets/images/google_logo.png";
 import email from "../assets/images/email_logo.png";
 import oculto from "../assets/images/oculto.png";
@@ -8,10 +7,8 @@ const Login = () => {
 
     return (
         <div className="corpo-login">
-
-            <div className="login-header">
-                <img src={logo} alt="Logo SHARK3D" />
-                <h1>SHARK3D</h1>
+            <div className="header-login">       
+                <h1>AUTOCENTER PRIME</h1>
             </div>
 
             <div className="formulario-conta">

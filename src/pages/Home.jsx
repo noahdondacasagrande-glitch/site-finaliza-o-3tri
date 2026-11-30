@@ -1,5 +1,5 @@
 import { useState } from "react";
-import logo from "../assets/images/logo.png";
+
 import ecu1 from "../assets/images/imagemP1.jpg";
 import ecu2 from "../assets/images/imagemP2.jpg";
 import ecu3 from "../assets/images/imagemP3.jpg";
@@ -16,8 +16,8 @@ function Home() {
         <div className="home">
             <div className="header-home">
                 <div className="Logo">
-                    <img src={logo} alt="" />
-                    <p>SHARK3D</p>
+                    
+                    <p>AUTOCENTER PRIME</p>
                 </div>
                 <div className="fazer_login">
                     <a href="/login">Fazer Login</a>
