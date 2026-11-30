@@ -45,9 +45,37 @@ function Produtos() {
                        
                         <p>AUTOCENTER PRIME</p>
                     </a>
-                    <div className="separador-header-direita">
+                   <div className="separador-header-direita">
                         <div className="pesquisa">
-                            <input type="text" placeholder="Pesquisar" />
+                            <label htmlFor="dados_pesquisa"></label>
+                            <input
+                                id="dados_pesquisa"
+                                type="text"
+                                className="dados_pesquisa_com_icone"
+                                placeholder="Pesquisar"
+                            />
+                        </div>
+
+                        <Link to="/carrinho" aria-label="Carrinho">
+                            <img src={carrinho} alt="Carrinho" />
+                        </Link>
+
+                        <Link
+                            to="/fale_conosco"
+                            className="FAQ"
+                            aria-label="Detalhes"
+                        >
+                            <img src={detalhes} alt="Detalhes" />
+                        </Link>
+
+                        <Link
+                            to="/area_cliente"
+                            className="login"
+                            aria-label="Login"
+                        >
+                            <img src={login} alt="Login" />
+                        </Link>
+                        </div>
                         </div>
                     </div>
                 </div>
