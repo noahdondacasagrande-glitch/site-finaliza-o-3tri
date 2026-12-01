@@ -77,7 +77,6 @@ function Produtos() {
 
             <style>{estilos}</style>
 
-            {/* CABEÇALHO */}
             <div className="header-produtos">
                 <div className="header">
 
@@ -122,7 +121,6 @@ function Produtos() {
                 </div>
             </div>
 
-            {/* CONTEÚDO DOS PRODUTOS */}
             <div className="produtos-conteudo">
 
                 <div className="produtos-cards">
@@ -168,22 +166,8 @@ function Produtos() {
                 </div>
             </div>
 
-            {/* RODAPÉ */}
             <div className="footer-produtos">
 
-                <Link
-                    to="/"
-                    className="produtos-para-solucoes"
-                >
-                    Início
-                </Link>
-
-                <Link
-                    to="/sobre"
-                    className="produtos-para-sobre"
-                >
-                    Sobre
-                </Link>
 
             </div>
 
